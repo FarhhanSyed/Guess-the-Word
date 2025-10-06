@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+{% if status == 'won' %}
+  <h2 style="color:green;">🎉 You guessed it right!</h2>
+{% else %}
+  <h2 style="color:red;">❌ Better luck next time!</h2>
+{% endif %}
+<a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+{% endblock %}

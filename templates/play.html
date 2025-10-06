@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Game ID: {{ game.id }}</h2>
+<form method="POST">
+  <input type="text" name="guess" maxlength="5" required>
+  <button type="submit">Submit Guess</button>
+</form>
+<hr>
+{% for g in guesses %}
+  <p>
+    {% for letter, color in zip(g.guess_text, g.result.split(',')) %}
+      <span class="box {{ color }}">{{ letter }}</span>
+    {% endfor %}
+  </p>
+{% endfor %}
+{% endblock %}

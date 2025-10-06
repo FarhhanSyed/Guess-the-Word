@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.flash li {
+  color: red;
+  list-style: none;
+}
+
+.box {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin: 3px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.green { background-color: #6aaa64; color: white; }
+.orange { background-color: #c9b458; color: white; }
+.grey { background-color: #787c7e; color: white; }
